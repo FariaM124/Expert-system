@@ -1,0 +1,2226 @@
+[
+  {
+    "date": "2025-05-16 19:57:43",
+    "method": "Symptoms-based",
+    "input": [
+      "abdominal cramps",
+      "blood in urine",
+      "blurred vision",
+      "chest pain",
+      "chest tightness",
+      "chills"
+    ],
+    "results": [
+      {
+        "disease": "hypertension",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 37.998999999999995,
+        "treatment": "ACE inhibitors, lifestyle changes",
+        "medicines": ""
+      },
+      {
+        "disease": "asthma",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 4,
+        "confidence": 25.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 22.501,
+        "treatment": "Inhalers (albuterol), corticosteroids",
+        "medicines": ""
+      },
+      {
+        "disease": "malaria",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Antimalarial drugs (chloroquine, artemisinin)",
+        "medicines": ""
+      },
+      {
+        "disease": "flu",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Rest, fluids, antiviral medications",
+        "medicines": ""
+      },
+      {
+        "disease": "pneumonia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Antibiotics, oxygen therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "migraine",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Pain relievers (triptans)",
+        "medicines": ""
+      },
+      {
+        "disease": "diabetes",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Insulin, oral medications",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "stroke",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Clot-busting drugs, rehabilitation",
+        "medicines": ""
+      },
+      {
+        "disease": "heart attack",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Aspirin, angioplasty",
+        "medicines": ""
+      },
+      {
+        "disease": "gerd",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Antacids, H2 blockers",
+        "medicines": ""
+      },
+      {
+        "disease": "hemophilia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 16.67,
+        "weighted_confidence": 19.001,
+        "treatment": "Clotting factor replacement",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 19:58:27",
+    "method": "Disease-based",
+    "input": "allergies",
+    "user_responses": {
+      "sneezing": false,
+      "itchy eyes": false,
+      "runny nose": false,
+      "hives": false,
+      "congestion": false
+    },
+    "result": {
+      "disease": "allergies",
+      "matched_symptoms": 0,
+      "total_symptoms": 5,
+      "confidence": 0.0,
+      "treatment": "Antihistamines",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 19:58:48",
+    "method": "Disease-based",
+    "input": "allergies",
+    "user_responses": {
+      "sneezing": false,
+      "itchy eyes": false,
+      "runny nose": false,
+      "hives": false,
+      "congestion": false
+    },
+    "result": {
+      "disease": "allergies",
+      "matched_symptoms": 0,
+      "total_symptoms": 5,
+      "confidence": 0.0,
+      "treatment": "Antihistamines",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 20:00:04",
+    "method": "Symptoms-based",
+    "input": [
+      "abdominal cramps",
+      "abdominal pain",
+      "agitation"
+    ],
+    "results": [
+      {
+        "disease": "typhoid",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antibiotics (ciprofloxacin)",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis a",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Rest, hydration",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis b",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antivirals (tenofovir)",
+        "medicines": ""
+      },
+      {
+        "disease": "appendicitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Surgery (appendectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "gallstones",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Surgery (cholecystectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "ibs",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Diet changes, antispasmodics",
+        "medicines": ""
+      },
+      {
+        "disease": "pancreatitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Fasting, IV fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 20:00:16",
+    "method": "Symptoms-based",
+    "input": [
+      "abdominal cramps"
+    ],
+    "results": [
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 100.0,
+        "weighted_confidence": 44.0,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 20:00:20",
+    "method": "Symptoms-based",
+    "input": [
+      "abdominal cramps"
+    ],
+    "results": [
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 100.0,
+        "weighted_confidence": 44.0,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 20:00:38",
+    "method": "Symptoms-based",
+    "input": [
+      "abdominal cramps",
+      "abdominal pain",
+      "agitation",
+      "anemia"
+    ],
+    "results": [
+      {
+        "disease": "typhoid",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antibiotics (ciprofloxacin)",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis a",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Rest, hydration",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis b",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antivirals (tenofovir)",
+        "medicines": ""
+      },
+      {
+        "disease": "appendicitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Surgery (appendectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "gallstones",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Surgery (cholecystectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "ibs",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Diet changes, antispasmodics",
+        "medicines": ""
+      },
+      {
+        "disease": "sickle cell",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Pain management, transfusions",
+        "medicines": ""
+      },
+      {
+        "disease": "pancreatitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Fasting, IV fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 20:00:53",
+    "method": "Disease-based",
+    "input": "dengue",
+    "user_responses": {
+      "fever": false,
+      "headache": false,
+      "joint pain": false,
+      "skin rash": false,
+      "nausea": false
+    },
+    "result": {
+      "disease": "dengue",
+      "matched_symptoms": 0,
+      "total_symptoms": 5,
+      "confidence": 0.0,
+      "treatment": "Pain relievers (acetaminophen)",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 20:01:18",
+    "method": "Disease-based",
+    "input": "dengue",
+    "user_responses": {
+      "fever": false,
+      "headache": false,
+      "joint pain": false,
+      "skin rash": false,
+      "nausea": false
+    },
+    "result": {
+      "disease": "dengue",
+      "matched_symptoms": 0,
+      "total_symptoms": 5,
+      "confidence": 0.0,
+      "treatment": "Pain relievers (acetaminophen)",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 20:09:31",
+    "method": "Symptoms-based",
+    "input": [
+      "abdominal cramps",
+      "abdominal pain",
+      "blackheads",
+      "blisters",
+      "concentration issues",
+      "confusion",
+      "congestion",
+      "constipation"
+    ],
+    "results": [
+      {
+        "disease": "typhoid",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 35.5,
+        "treatment": "Antibiotics (ciprofloxacin)",
+        "medicines": ""
+      },
+      {
+        "disease": "ibs",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 35.5,
+        "treatment": "Diet changes, antispasmodics",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis a",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Rest, hydration",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis b",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Antivirals (tenofovir)",
+        "medicines": ""
+      },
+      {
+        "disease": "appendicitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Surgery (appendectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "insomnia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Cognitive therapy, sleep hygiene",
+        "medicines": ""
+      },
+      {
+        "disease": "epilepsy",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Antiepileptic drugs",
+        "medicines": ""
+      },
+      {
+        "disease": "allergies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Antihistamines",
+        "medicines": ""
+      },
+      {
+        "disease": "stroke",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Clot-busting drugs, rehabilitation",
+        "medicines": ""
+      },
+      {
+        "disease": "gallstones",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Surgery (cholecystectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "acne",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Topical creams",
+        "medicines": ""
+      },
+      {
+        "disease": "alzheimer's",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Cholinesterase inhibitors",
+        "medicines": ""
+      },
+      {
+        "disease": "pancreatitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Fasting, IV fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      },
+      {
+        "disease": "scabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Permethrin cream",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 20:15:49",
+    "method": "Symptoms-based",
+    "input": [
+      "abdominal cramps",
+      "abdominal pain",
+      "blackheads",
+      "blisters",
+      "concentration issues",
+      "confusion",
+      "congestion",
+      "constipation"
+    ],
+    "results": [
+      {
+        "disease": "typhoid",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 35.5,
+        "treatment": "Antibiotics (ciprofloxacin)",
+        "medicines": ""
+      },
+      {
+        "disease": "ibs",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 35.5,
+        "treatment": "Diet changes, antispasmodics",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis a",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Rest, hydration",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis b",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Antivirals (tenofovir)",
+        "medicines": ""
+      },
+      {
+        "disease": "appendicitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Surgery (appendectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "insomnia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Cognitive therapy, sleep hygiene",
+        "medicines": ""
+      },
+      {
+        "disease": "epilepsy",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Antiepileptic drugs",
+        "medicines": ""
+      },
+      {
+        "disease": "allergies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Antihistamines",
+        "medicines": ""
+      },
+      {
+        "disease": "stroke",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Clot-busting drugs, rehabilitation",
+        "medicines": ""
+      },
+      {
+        "disease": "gallstones",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Surgery (cholecystectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "acne",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Topical creams",
+        "medicines": ""
+      },
+      {
+        "disease": "alzheimer's",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Cholinesterase inhibitors",
+        "medicines": ""
+      },
+      {
+        "disease": "pancreatitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Fasting, IV fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      },
+      {
+        "disease": "scabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 12.5,
+        "weighted_confidence": 17.75,
+        "treatment": "Permethrin cream",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 20:16:34",
+    "method": "Symptoms-based",
+    "input": [
+      "concentration issues",
+      "confusion",
+      "congestion"
+    ],
+    "results": [
+      {
+        "disease": "insomnia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Cognitive therapy, sleep hygiene",
+        "medicines": ""
+      },
+      {
+        "disease": "epilepsy",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antiepileptic drugs",
+        "medicines": ""
+      },
+      {
+        "disease": "allergies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antihistamines",
+        "medicines": ""
+      },
+      {
+        "disease": "stroke",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Clot-busting drugs, rehabilitation",
+        "medicines": ""
+      },
+      {
+        "disease": "alzheimer's",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Cholinesterase inhibitors",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 20:17:20",
+    "method": "Disease-based",
+    "input": "covid-19",
+    "user_responses": {
+      "fever": false,
+      "cough": false,
+      "loss of taste": false,
+      "shortness of breath": false,
+      "fatigue": false
+    },
+    "result": {
+      "disease": "covid-19",
+      "matched_symptoms": 0,
+      "total_symptoms": 5,
+      "confidence": 0.0,
+      "treatment": "Rest, isolation, antivirals",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 20:17:48",
+    "method": "Disease-based",
+    "input": "typhoid",
+    "user_responses": {
+      "fever": false,
+      "headache": false,
+      "abdominal pain": false,
+      "constipation": false,
+      "weakness": false
+    },
+    "result": {
+      "disease": "typhoid",
+      "matched_symptoms": 0,
+      "total_symptoms": 5,
+      "confidence": 0.0,
+      "treatment": "Antibiotics (ciprofloxacin)",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 20:19:26",
+    "method": "Disease-based",
+    "input": "malaria",
+    "user_responses": {
+      "fever": false,
+      "chills": false,
+      "headache": false,
+      "nausea": false,
+      "vomiting": false
+    },
+    "result": {
+      "disease": "malaria",
+      "matched_symptoms": 0,
+      "total_symptoms": 5,
+      "confidence": 0.0,
+      "treatment": "Antimalarial drugs (chloroquine, artemisinin)",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 20:19:38",
+    "method": "Symptoms-based",
+    "input": [
+      "chills",
+      "fever",
+      "headache"
+    ],
+    "results": [
+      {
+        "disease": "malaria",
+        "matched_symptoms": 3,
+        "total_disease_symptoms": 5,
+        "confidence": 60.0,
+        "symptom_coverage": 100.0,
+        "weighted_confidence": 72.0,
+        "treatment": "Antimalarial drugs (chloroquine, artemisinin)",
+        "medicines": ""
+      },
+      {
+        "disease": "flu",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 66.67,
+        "weighted_confidence": 48.001000000000005,
+        "treatment": "Rest, fluids, antiviral medications",
+        "medicines": ""
+      },
+      {
+        "disease": "typhoid",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 66.67,
+        "weighted_confidence": 48.001000000000005,
+        "treatment": "Antibiotics (ciprofloxacin)",
+        "medicines": ""
+      },
+      {
+        "disease": "dengue",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 66.67,
+        "weighted_confidence": 48.001000000000005,
+        "treatment": "Pain relievers (acetaminophen)",
+        "medicines": ""
+      },
+      {
+        "disease": "chickenpox",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 66.67,
+        "weighted_confidence": 48.001000000000005,
+        "treatment": "Antihistamines, calamine lotion",
+        "medicines": ""
+      },
+      {
+        "disease": "sinusitis",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 66.67,
+        "weighted_confidence": 48.001000000000005,
+        "treatment": "Nasal sprays, decongestants",
+        "medicines": ""
+      },
+      {
+        "disease": "meningitis",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 66.67,
+        "weighted_confidence": 48.001000000000005,
+        "treatment": "Antibiotics, corticosteroids",
+        "medicines": ""
+      },
+      {
+        "disease": "polio",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 66.67,
+        "weighted_confidence": 48.001000000000005,
+        "treatment": "Supportive care",
+        "medicines": ""
+      },
+      {
+        "disease": "tuberculosis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antibiotics (rifampin, isoniazid)",
+        "medicines": ""
+      },
+      {
+        "disease": "covid-19",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Rest, isolation, antivirals",
+        "medicines": ""
+      },
+      {
+        "disease": "measles",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Vitamin A, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis a",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Rest, hydration",
+        "medicines": ""
+      },
+      {
+        "disease": "pneumonia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antibiotics, oxygen therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "migraine",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Pain relievers (triptans)",
+        "medicines": ""
+      },
+      {
+        "disease": "hypertension",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "ACE inhibitors, lifestyle changes",
+        "medicines": ""
+      },
+      {
+        "disease": "appendicitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Surgery (appendectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "lupus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Immunosuppressants",
+        "medicines": ""
+      },
+      {
+        "disease": "leukemia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Chemotherapy",
+        "medicines": ""
+      },
+      {
+        "disease": "lymphoma",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Radiation, chemotherapy",
+        "medicines": ""
+      },
+      {
+        "disease": "pancreatitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Fasting, IV fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "hiv/aids",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antiretroviral therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "zika virus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Rest, fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "chikungunya",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Pain relief, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      },
+      {
+        "disease": "tetanus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Tetanus immune globulin",
+        "medicines": ""
+      },
+      {
+        "disease": "whooping cough",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antibiotics",
+        "medicines": ""
+      },
+      {
+        "disease": "tonsillitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 33.33,
+        "weighted_confidence": 23.999,
+        "treatment": "Antibiotics, rest",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 20:25:56",
+    "method": "Symptoms-based",
+    "input": [
+      "blurred vision",
+      "body aches",
+      "chills",
+      "fever",
+      "headache"
+    ],
+    "results": [
+      {
+        "disease": "malaria",
+        "matched_symptoms": 3,
+        "total_disease_symptoms": 5,
+        "confidence": 60.0,
+        "symptom_coverage": 60.0,
+        "weighted_confidence": 60.0,
+        "treatment": "Antimalarial drugs (chloroquine, artemisinin)",
+        "medicines": ""
+      },
+      {
+        "disease": "flu",
+        "matched_symptoms": 3,
+        "total_disease_symptoms": 5,
+        "confidence": 60.0,
+        "symptom_coverage": 60.0,
+        "weighted_confidence": 60.0,
+        "treatment": "Rest, fluids, antiviral medications",
+        "medicines": ""
+      },
+      {
+        "disease": "typhoid",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 40.0,
+        "weighted_confidence": 40.0,
+        "treatment": "Antibiotics (ciprofloxacin)",
+        "medicines": ""
+      },
+      {
+        "disease": "dengue",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 40.0,
+        "weighted_confidence": 40.0,
+        "treatment": "Pain relievers (acetaminophen)",
+        "medicines": ""
+      },
+      {
+        "disease": "chickenpox",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 40.0,
+        "weighted_confidence": 40.0,
+        "treatment": "Antihistamines, calamine lotion",
+        "medicines": ""
+      },
+      {
+        "disease": "sinusitis",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 40.0,
+        "weighted_confidence": 40.0,
+        "treatment": "Nasal sprays, decongestants",
+        "medicines": ""
+      },
+      {
+        "disease": "migraine",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 40.0,
+        "weighted_confidence": 40.0,
+        "treatment": "Pain relievers (triptans)",
+        "medicines": ""
+      },
+      {
+        "disease": "hypertension",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 40.0,
+        "weighted_confidence": 40.0,
+        "treatment": "ACE inhibitors, lifestyle changes",
+        "medicines": ""
+      },
+      {
+        "disease": "meningitis",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 40.0,
+        "weighted_confidence": 40.0,
+        "treatment": "Antibiotics, corticosteroids",
+        "medicines": ""
+      },
+      {
+        "disease": "polio",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 40.0,
+        "weighted_confidence": 40.0,
+        "treatment": "Supportive care",
+        "medicines": ""
+      },
+      {
+        "disease": "tuberculosis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Antibiotics (rifampin, isoniazid)",
+        "medicines": ""
+      },
+      {
+        "disease": "covid-19",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Rest, isolation, antivirals",
+        "medicines": ""
+      },
+      {
+        "disease": "measles",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Vitamin A, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis a",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Rest, hydration",
+        "medicines": ""
+      },
+      {
+        "disease": "pneumonia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Antibiotics, oxygen therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "diabetes",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Insulin, oral medications",
+        "medicines": ""
+      },
+      {
+        "disease": "appendicitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Surgery (appendectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "stroke",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Clot-busting drugs, rehabilitation",
+        "medicines": ""
+      },
+      {
+        "disease": "lupus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Immunosuppressants",
+        "medicines": ""
+      },
+      {
+        "disease": "leukemia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Chemotherapy",
+        "medicines": ""
+      },
+      {
+        "disease": "lymphoma",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Radiation, chemotherapy",
+        "medicines": ""
+      },
+      {
+        "disease": "pancreatitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Fasting, IV fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "hiv/aids",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Antiretroviral therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "zika virus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Rest, fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "chikungunya",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Pain relief, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      },
+      {
+        "disease": "tetanus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Tetanus immune globulin",
+        "medicines": ""
+      },
+      {
+        "disease": "whooping cough",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Antibiotics",
+        "medicines": ""
+      },
+      {
+        "disease": "tonsillitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 20.0,
+        "weighted_confidence": 20.0,
+        "treatment": "Antibiotics, rest",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 21:43:49",
+    "method": "Symptoms-based",
+    "input": [
+      "chills",
+      "fever",
+      "joint pain",
+      "nausea"
+    ],
+    "results": [
+      {
+        "disease": "malaria",
+        "matched_symptoms": 3,
+        "total_disease_symptoms": 5,
+        "confidence": 60.0,
+        "symptom_coverage": 75.0,
+        "weighted_confidence": 64.5,
+        "treatment": "Antimalarial drugs (chloroquine, artemisinin)",
+        "medicines": ""
+      },
+      {
+        "disease": "dengue",
+        "matched_symptoms": 3,
+        "total_disease_symptoms": 5,
+        "confidence": 60.0,
+        "symptom_coverage": 75.0,
+        "weighted_confidence": 64.5,
+        "treatment": "Pain relievers (acetaminophen)",
+        "medicines": ""
+      },
+      {
+        "disease": "chikungunya",
+        "matched_symptoms": 3,
+        "total_disease_symptoms": 5,
+        "confidence": 60.0,
+        "symptom_coverage": 75.0,
+        "weighted_confidence": 64.5,
+        "treatment": "Pain relief, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "flu",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 43.0,
+        "treatment": "Rest, fluids, antiviral medications",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis a",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 43.0,
+        "treatment": "Rest, hydration",
+        "medicines": ""
+      },
+      {
+        "disease": "appendicitis",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 43.0,
+        "treatment": "Surgery (appendectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 43.0,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "meningitis",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 43.0,
+        "treatment": "Antibiotics, corticosteroids",
+        "medicines": ""
+      },
+      {
+        "disease": "lupus",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 43.0,
+        "treatment": "Immunosuppressants",
+        "medicines": ""
+      },
+      {
+        "disease": "pancreatitis",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 43.0,
+        "treatment": "Fasting, IV fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "zika virus",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 43.0,
+        "treatment": "Rest, fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "tuberculosis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antibiotics (rifampin, isoniazid)",
+        "medicines": ""
+      },
+      {
+        "disease": "covid-19",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Rest, isolation, antivirals",
+        "medicines": ""
+      },
+      {
+        "disease": "typhoid",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antibiotics (ciprofloxacin)",
+        "medicines": ""
+      },
+      {
+        "disease": "chickenpox",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antihistamines, calamine lotion",
+        "medicines": ""
+      },
+      {
+        "disease": "measles",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Vitamin A, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis b",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antivirals (tenofovir)",
+        "medicines": ""
+      },
+      {
+        "disease": "pneumonia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antibiotics, oxygen therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "sinusitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Nasal sprays, decongestants",
+        "medicines": ""
+      },
+      {
+        "disease": "migraine",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Pain relievers (triptans)",
+        "medicines": ""
+      },
+      {
+        "disease": "arthritis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "NSAIDs, physical therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "obesity",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Diet, exercise, bariatric surgery",
+        "medicines": ""
+      },
+      {
+        "disease": "heart attack",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Aspirin, angioplasty",
+        "medicines": ""
+      },
+      {
+        "disease": "gastritis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antacids, PPIs",
+        "medicines": ""
+      },
+      {
+        "disease": "gallstones",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Surgery (cholecystectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "leukemia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Chemotherapy",
+        "medicines": ""
+      },
+      {
+        "disease": "lymphoma",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Radiation, chemotherapy",
+        "medicines": ""
+      },
+      {
+        "disease": "hiv/aids",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antiretroviral therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      },
+      {
+        "disease": "tetanus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Tetanus immune globulin",
+        "medicines": ""
+      },
+      {
+        "disease": "whooping cough",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antibiotics",
+        "medicines": ""
+      },
+      {
+        "disease": "polio",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Supportive care",
+        "medicines": ""
+      },
+      {
+        "disease": "tonsillitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 25.0,
+        "weighted_confidence": 21.5,
+        "treatment": "Antibiotics, rest",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 21:44:21",
+    "method": "Symptoms-based",
+    "input": [
+      "chills",
+      "fever"
+    ],
+    "results": [
+      {
+        "disease": "malaria",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 100.0,
+        "weighted_confidence": 58.0,
+        "treatment": "Antimalarial drugs (chloroquine, artemisinin)",
+        "medicines": ""
+      },
+      {
+        "disease": "flu",
+        "matched_symptoms": 2,
+        "total_disease_symptoms": 5,
+        "confidence": 40.0,
+        "symptom_coverage": 100.0,
+        "weighted_confidence": 58.0,
+        "treatment": "Rest, fluids, antiviral medications",
+        "medicines": ""
+      },
+      {
+        "disease": "tuberculosis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Antibiotics (rifampin, isoniazid)",
+        "medicines": ""
+      },
+      {
+        "disease": "covid-19",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Rest, isolation, antivirals",
+        "medicines": ""
+      },
+      {
+        "disease": "typhoid",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Antibiotics (ciprofloxacin)",
+        "medicines": ""
+      },
+      {
+        "disease": "dengue",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Pain relievers (acetaminophen)",
+        "medicines": ""
+      },
+      {
+        "disease": "chickenpox",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Antihistamines, calamine lotion",
+        "medicines": ""
+      },
+      {
+        "disease": "measles",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Vitamin A, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "hepatitis a",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Rest, hydration",
+        "medicines": ""
+      },
+      {
+        "disease": "pneumonia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Antibiotics, oxygen therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "sinusitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Nasal sprays, decongestants",
+        "medicines": ""
+      },
+      {
+        "disease": "appendicitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Surgery (appendectomy)",
+        "medicines": ""
+      },
+      {
+        "disease": "food poisoning",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Rehydration, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "meningitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Antibiotics, corticosteroids",
+        "medicines": ""
+      },
+      {
+        "disease": "lupus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Immunosuppressants",
+        "medicines": ""
+      },
+      {
+        "disease": "leukemia",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Chemotherapy",
+        "medicines": ""
+      },
+      {
+        "disease": "lymphoma",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Radiation, chemotherapy",
+        "medicines": ""
+      },
+      {
+        "disease": "pancreatitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Fasting, IV fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "hiv/aids",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Antiretroviral therapy",
+        "medicines": ""
+      },
+      {
+        "disease": "zika virus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Rest, fluids",
+        "medicines": ""
+      },
+      {
+        "disease": "chikungunya",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Pain relief, rest",
+        "medicines": ""
+      },
+      {
+        "disease": "rabies",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Post-exposure vaccine",
+        "medicines": ""
+      },
+      {
+        "disease": "tetanus",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Tetanus immune globulin",
+        "medicines": ""
+      },
+      {
+        "disease": "whooping cough",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Antibiotics",
+        "medicines": ""
+      },
+      {
+        "disease": "polio",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Supportive care",
+        "medicines": ""
+      },
+      {
+        "disease": "tonsillitis",
+        "matched_symptoms": 1,
+        "total_disease_symptoms": 5,
+        "confidence": 20.0,
+        "symptom_coverage": 50.0,
+        "weighted_confidence": 29.0,
+        "treatment": "Antibiotics, rest",
+        "medicines": ""
+      }
+    ]
+  },
+  {
+    "date": "2025-05-16 21:45:09",
+    "method": "Disease-based",
+    "input": "dengue",
+    "user_responses": {
+      "fever": true,
+      "headache": false,
+      "joint pain": true,
+      "skin rash": true,
+      "nausea": false
+    },
+    "result": {
+      "disease": "dengue",
+      "matched_symptoms": 3,
+      "total_symptoms": 5,
+      "confidence": 60.0,
+      "treatment": "Pain relievers (acetaminophen)",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 21:45:35",
+    "method": "Disease-based",
+    "input": "dengue",
+    "user_responses": {
+      "fever": true,
+      "headache": true,
+      "joint pain": true,
+      "skin rash": true,
+      "nausea": true
+    },
+    "result": {
+      "disease": "dengue",
+      "matched_symptoms": 5,
+      "total_symptoms": 5,
+      "confidence": 100.0,
+      "treatment": "Pain relievers (acetaminophen)",
+      "medicines": ""
+    }
+  },
+  {
+    "date": "2025-05-16 21:51:51",
+    "method": "Disease-based",
+    "input": "bronchitis",
+    "user_responses": {
+      "cough": false,
+      "mucus": false,
+      "fatigue": false,
+      "shortness of breath": false,
+      "chest discomfort": false
+    },
+    "result": {
+      "disease": "bronchitis",
+      "matched_symptoms": 0,
+      "total_symptoms": 5,
+      "confidence": 0.0,
+      "treatment": "Rest, bronchodilators",
+      "medicines": ""
+    }
+  }
+]

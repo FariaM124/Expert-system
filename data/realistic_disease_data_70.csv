@@ -1,0 +1,65 @@
+Disease,Symptoms,Treatment
+Malaria,"fever, chills, headache, nausea, vomiting","Antimalarial drugs (chloroquine, artemisinin)"
+Tuberculosis,"cough, weight loss, night sweats, fever, fatigue","Antibiotics (rifampin, isoniazid)"
+Flu,"fever, chills, body aches, cough, sore throat","Rest, fluids, antiviral medications"
+COVID-19,"fever, cough, loss of taste, shortness of breath, fatigue","Rest, isolation, antivirals"
+Typhoid,"fever, headache, abdominal pain, constipation, weakness",Antibiotics (ciprofloxacin)
+Dengue,"fever, headache, joint pain, skin rash, nausea",Pain relievers (acetaminophen)
+Asthma,"shortness of breath, wheezing, cough, chest tightness","Inhalers (albuterol), corticosteroids"
+Chickenpox,"fever, rash, fatigue, loss of appetite, headache","Antihistamines, calamine lotion"
+Measles,"fever, rash, runny nose, cough, red eyes","Vitamin A, rest"
+Hepatitis A,"fatigue, nausea, abdominal pain, loss of appetite, fever","Rest, hydration"
+Hepatitis B,"abdominal pain, dark urine, joint pain, loss of appetite, yellowing skin",Antivirals (tenofovir)
+Pneumonia,"cough, fever, shortness of breath, chest pain, fatigue","Antibiotics, oxygen therapy"
+Bronchitis,"cough, mucus, fatigue, shortness of breath, chest discomfort","Rest, bronchodilators"
+Sinusitis,"facial pain, headache, runny nose, nasal congestion, fever","Nasal sprays, decongestants"
+Migraine,"headache, nausea, sensitivity to light, blurred vision, vomiting",Pain relievers (triptans)
+Hypertension,"headache, dizziness, chest pain, shortness of breath, blurred vision","ACE inhibitors, lifestyle changes"
+Diabetes,"fatigue, increased thirst, frequent urination, blurred vision, slow healing","Insulin, oral medications"
+Appendicitis,"abdominal pain, nausea, vomiting, loss of appetite, fever",Surgery (appendectomy)
+Food Poisoning,"nausea, vomiting, diarrhea, abdominal cramps, fever","Rehydration, rest"
+Meningitis,"fever, headache, stiff neck, nausea, sensitivity to light","Antibiotics, corticosteroids"
+UTI,"frequent urination, burning sensation, cloudy urine, pelvic pain, urgency",Antibiotics
+Insomnia,"trouble sleeping, waking early, daytime fatigue, irritability, concentration issues","Cognitive therapy, sleep hygiene"
+Epilepsy,"seizures, loss of consciousness, confusion, staring spells, jerking movements",Antiepileptic drugs
+Anemia,"fatigue, pale skin, shortness of breath, dizziness, cold hands",Iron supplements
+Allergies,"sneezing, itchy eyes, runny nose, hives, congestion",Antihistamines
+Arthritis,"joint pain, stiffness, swelling, decreased range of motion, fatigue","NSAIDs, physical therapy"
+Obesity,"excess body fat, fatigue, joint pain, snoring, shortness of breath","Diet, exercise, bariatric surgery"
+Stroke,"sudden numbness, confusion, trouble speaking, loss of balance, blurred vision","Clot-busting drugs, rehabilitation"
+Heart Attack,"chest pain, shortness of breath, nausea, sweating, lightheadedness","Aspirin, angioplasty"
+Gastritis,"upper stomach pain, nausea, vomiting, bloating, loss of appetite","Antacids, PPIs"
+Gallstones,"abdominal pain, nausea, vomiting, jaundice, back pain",Surgery (cholecystectomy)
+GERD,"heartburn, regurgitation, chest pain, trouble swallowing, sore throat","Antacids, H2 blockers"
+IBS,"abdominal pain, bloating, diarrhea, constipation, gas","Diet changes, antispasmodics"
+Celiac Disease,"diarrhea, bloating, weight loss, fatigue, rash",Gluten-free diet
+Psoriasis,"red patches, dry skin, itching, burning, thickened nails",Topical treatments
+Eczema,"itchy skin, red patches, dry skin, cracking, inflammation","Moisturizers, steroids"
+Acne,"pimples, blackheads, whiteheads, oily skin, scarring",Topical creams
+Thyroid Disorder,"fatigue, weight changes, hair loss, mood swings, cold sensitivity",Thyroid hormone therapy
+Parkinson's,"tremors, slow movement, rigid muscles, balance loss, speech changes","Levodopa, therapy"
+Alzheimer's,"memory loss, confusion, language issues, disorientation, mood swings",Cholinesterase inhibitors
+Depression,"sadness, loss of interest, sleep changes, fatigue, thoughts of death","Antidepressants, therapy"
+Anxiety,"nervousness, restlessness, rapid breathing, increased heart rate, sweating","Therapy, SSRIs"
+Bipolar Disorder,"mood swings, elevated mood, depression, irritability, sleep issues",Mood stabilizers
+Schizophrenia,"delusions, hallucinations, disorganized speech, social withdrawal, flat affect",Antipsychotics
+OCD,"obsessions, compulsions, anxiety, rituals, guilt","SSRIs, therapy"
+ADHD,"inattention, hyperactivity, impulsivity, trouble focusing, restlessness",Stimulants
+Autism,"difficulty in communication, repetitive behaviors, resistance to change, sensory issues, social challenges",Behavioral therapy
+Lupus,"fatigue, joint pain, rash, fever, sensitivity to sunlight",Immunosuppressants
+Multiple Sclerosis,"numbness, vision loss, tingling, fatigue, muscle weakness","Steroids, interferons"
+Sickle Cell,"pain, anemia, swelling, infections, delayed growth","Pain management, transfusions"
+Hemophilia,"excessive bleeding, bruising, joint swelling, blood in urine, nosebleeds",Clotting factor replacement
+Leukemia,"fever, frequent infections, fatigue, easy bruising, weight loss",Chemotherapy
+Lymphoma,"swollen lymph nodes, weight loss, fatigue, fever, night sweats","Radiation, chemotherapy"
+Pancreatitis,"abdominal pain, nausea, vomiting, fever, rapid pulse","Fasting, IV fluids"
+HIV/AIDS,"fever, weight loss, night sweats, fatigue, recurrent infections",Antiretroviral therapy
+Zika Virus,"fever, rash, joint pain, red eyes, muscle pain","Rest, fluids"
+Chikungunya,"fever, joint pain, rash, fatigue, nausea","Pain relief, rest"
+Rabies,"fever, confusion, agitation, hallucinations, excess salivation",Post-exposure vaccine
+Tetanus,"muscle stiffness, jaw cramping, trouble swallowing, seizures, fever",Tetanus immune globulin
+Whooping Cough,"severe cough, vomiting, exhaustion, runny nose, fever",Antibiotics
+Polio,"fever, fatigue, headache, stiffness, paralysis",Supportive care
+Scabies,"intense itching, rash, sores, blisters, thin burrows",Permethrin cream
+Ringworm,"circular rash, itching, scaling, redness, hair loss",Antifungal cream
+Tonsillitis,"sore throat, red tonsils, difficulty swallowing, fever, swollen lymph nodes","Antibiotics, rest"

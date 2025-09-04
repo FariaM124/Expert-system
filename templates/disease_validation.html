@@ -1,0 +1,155 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container">
+    {% if error %}
+    <div class="alert alert-danger mb-4" role="alert">
+        {{ error }}
+    </div>
+    {% endif %}
+
+    <div class="row">
+        <div class="col-12 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Disease Validation</h3>
+                    <p class="text-muted mb-0">Check your symptoms against a specific disease</p>
+                </div>
+                <div class="card-body">
+                    <form action="{{ url_for('diagnose_by_disease_route') }}" method="post" id="disease-form">
+                        <div class="mb-4">
+                            <label class="form-label">Select Disease</label>
+                            <select id="disease-select" name="disease" class="form-select" required>
+                                <option value="">Select a disease...</option>
+                                {% for d in diseases %}
+                                <option value="{{ d }}" {% if d == disease %}selected{% endif %}>
+                                    {{ d|title }}
+                                </option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                        {% if disease %}
+                        <div class="symptoms-checklist mb-4">
+                            <h4 class="mb-3">
+                                <i class="fas fa-clipboard-list me-2"></i>Symptoms for {{ disease|title }}
+                            </h4>
+                            <p class="text-muted mb-3">Please check all symptoms that you are experiencing:</p>
+                            
+                            {% for symptom in symptoms %}
+                            <div class="symptom-check-item mb-2 p-3 border rounded">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" 
+                                           name="symptom_{{ symptom|replace(' ', '_')|lower }}" 
+                                           value="yes" 
+                                           id="{{ symptom|replace(' ', '_')|lower }}_yes"
+                                           {% if responses and responses[symptom] %}checked{% endif %}
+                                           required>
+                                    <label class="form-check-label" for="{{ symptom|replace(' ', '_')|lower }}_yes">
+                                        <i class="fas fa-check text-success me-2"></i>{{ symptom }}
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" 
+                                           name="symptom_{{ symptom|replace(' ', '_')|lower }}" 
+                                           value="no" 
+                                           id="{{ symptom|replace(' ', '_')|lower }}_no"
+                                           {% if responses and not responses[symptom] %}checked{% endif %}
+                                           required>
+                                    <label class="form-check-label" for="{{ symptom|replace(' ', '_')|lower }}_no">
+                                        <i class="fas fa-times text-danger me-2"></i>I don't have this symptom
+                                    </label>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-check-circle me-2"></i>Validate Symptoms
+                        </button>
+                        {% endif %}
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        {% if result %}
+        <div class="col-12">
+            <div class="card result-card">
+                <div class="card-body">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="disease-icon me-3">
+                            <i class="fas fa-virus fa-2x text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="card-title mb-1">{{ disease|title }}</h4>
+                            <p class="text-muted mb-0">Diagnosis Results</p>
+                        </div>
+                    </div>
+
+                    <div class="confidence-container mb-4">
+                        <label class="form-label d-flex justify-content-between">
+                            <span>Match Confidence</span>
+                            <span class="confidence-value">{{ "%.1f"|format(result.confidence) }}%</span>
+                        </label>
+                        <div class="progress">
+                            <div class="progress-bar confidence-bar" 
+                                role="progressbar"
+                                data-confidence="{{ result.confidence }}"
+                                style="width: 0%"
+                                aria-valuenow="{{ result.confidence }}"
+                                aria-valuemin="0"
+                                aria-valuemax="100">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="info-box mb-3">
+                                <h5><i class="fas fa-check-circle me-2"></i>Symptoms Match</h5>
+                                <p class="mb-2">{{ result.matched_symptoms }} out of {{ result.total_symptoms }} symptoms match</p>
+                                <div class="progress" style="height: 4px;">
+                                    <div class="progress-bar bg-success" style="width: {{ (result.matched_symptoms / result.total_symptoms * 100)|round }}%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        {% if result.treatment %}
+                        <div class="col-md-6">
+                            <div class="info-box mb-3">
+                                <h5><i class="fas fa-prescription-bottle-medical me-2"></i>Treatment</h5>
+                                <p>{{ result.treatment }}</p>
+                            </div>
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    {% if result.medicines %}
+                    <div class="medicines-box mt-3">
+                        <h5><i class="fas fa-pills me-2"></i>Recommended Medicines</h5>
+                        <p>{{ result.medicines }}</p>
+                    </div>
+                    {% endif %}
+
+                    <div class="alert {% if result.confidence >= 70 %}alert-danger{% elif result.confidence >= 40 %}alert-warning{% else %}alert-info{% endif %} mt-4">
+                        <i class="fas fa-info-circle me-2"></i>
+                        {% if result.confidence >= 70 %}
+                        Your symptoms strongly match with {{ disease|title }}. Please consult a healthcare professional immediately.
+                        {% elif result.confidence >= 40 %}
+                        Your symptoms show moderate indication of {{ disease|title }}. Consider consulting a healthcare professional.
+                        {% else %}
+                        Your symptoms show low match with {{ disease|title }}. You might want to consider other conditions or consult a healthcare professional.
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %} 

@@ -1,0 +1,123 @@
+<!-- Main page -->
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container">
+    <div class="row mb-4">
+        <div class="col-12 text-center">
+            <h1 class="display-4 mb-3">Medical Expert System</h1>
+            <p class="lead">
+                Get instant disease diagnosis based on symptoms or validate specific disease conditions.
+                Our AI-powered system analyzes patterns to provide accurate results.
+            </p>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- Symptom-based Diagnosis -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h3>Diagnose by Symptoms</h3>
+                    <p class="text-black mb-0">Select multiple symptoms to get potential disease matches</p>
+                </div>
+                <div class="card-body">
+                    <form action="{{ url_for('diagnose_by_symptoms_route') }}" method="post" id="symptoms-form">
+                        <div class="mb-3">
+                            <div class="input-group">
+                                <input type="text" id="symptom-search" class="form-control" placeholder="Search symptoms...">
+                                <button type="button" class="btn btn-outline-secondary" id="clear-symptoms">
+                                    <i class="fas fa-times me-1"></i>Clear All
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div id="selected-symptoms" class="selected-symptoms mb-3"></div>
+                        
+                        <div id="symptom-list" class="symptom-list">
+                            {% for symptom in symptoms %}
+                            <div class="symptom-item">
+                                <input type="checkbox" class="form-check-input" name="symptoms" value="{{ symptom }}" id="symptom_{{ loop.index }}">
+                                <label class="form-check-label" for="symptom_{{ loop.index }}">{{ symptom }}</label>
+                            </div>
+                            {% endfor %}
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-search me-2"></i>Diagnose
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Disease-based Diagnosis -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h3>Diagnose by Disease</h3>
+                    <p class="text-black mb-0">Validate if you have a specific disease based on its symptoms</p>
+                </div>
+                <div class="card-body">
+                    <form action="{{ url_for('diagnose_by_disease_route') }}" method="post" id="disease-form">
+                        <div class="mb-4">
+                            <select id="disease-select" name="disease" class="form-select" required>
+                                <option value="">Select a disease...</option>
+                                {% for disease in diseases %}
+                                <option value="{{ disease }}">{{ disease|title }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <div id="symptom-form" class="mb-4">
+                            <!-- Symptoms will be loaded dynamically -->
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-check-circle me-2"></i>Validate Diagnosis
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="text-center mb-4">Key Features</h3>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="fas fa-search fa-2x text-primary mb-3"></i>
+                                <h5>Multiple Symptom Search</h5>
+                                <p>Search and select multiple symptoms to get accurate disease matches</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="fas fa-percentage fa-2x text-primary mb-3"></i>
+                                <h5>Confidence Levels</h5>
+                                <p>View match confidence percentages for better decision making</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center">
+                                <i class="fas fa-history fa-2x text-primary mb-3"></i>
+                                <h5>Diagnosis History</h5>
+                                <p>Keep track of your previous diagnoses and their results</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,219 @@
+<!-- Diagnosis results -->
+
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container">
+    {% if error %}
+    <div class="alert alert-danger mb-4" role="alert">
+        {{ error }}
+    </div>
+    {% endif %}
+
+    <div class="row">
+        <!-- Symptom-based Diagnosis -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Diagnose by Symptoms</h3>
+                </div>
+                <div class="card-body">
+                    <form action="{{ url_for('diagnose_by_symptoms_route') }}" method="post" id="symptoms-form">
+                        <div class="mb-3">
+                            <div class="input-group">
+                                <input type="text" id="symptom-search" class="form-control" placeholder="Search symptoms...">
+                                <button type="button" class="btn btn-outline-secondary" id="clear-symptoms">
+                                    <i class="fas fa-times me-1"></i>Clear All
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div id="selected-symptoms" class="selected-symptoms mb-3"></div>
+                        
+                        <div id="symptom-list" class="symptom-list">
+                            {% for symptom in symptoms %}
+                            <div class="symptom-item">
+                                <input type="checkbox" class="form-check-input" name="symptoms" value="{{ symptom }}" id="symptom_{{ loop.index }}">
+                                <label class="form-check-label" for="symptom_{{ loop.index }}">{{ symptom }}</label>
+                            </div>
+                            {% endfor %}
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-search me-2"></i>Diagnose
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Disease-based Diagnosis -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Diagnose by Disease</h3>
+                </div>
+                <div class="card-body">
+                    <form action="{{ url_for('diagnose_by_disease_route') }}" method="post" id="disease-form">
+                        <div class="mb-3">
+                            <select id="disease-select" name="disease" class="form-select" required>
+                                <option value="">Select a disease...</option>
+                                {% for disease in diseases %}
+                                <option value="{{ disease }}" {% if disease == request.form.get('disease') %}selected{% endif %}>
+                                    {{ disease|title }}
+                                </option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <div id="symptom-form" class="mb-3">
+                            <!-- Symptoms will be loaded dynamically -->
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-check-circle me-2"></i>Validate Diagnosis
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Section -->
+    {% if results %}
+    <div class="results-section">
+        <h2 class="mb-4">
+            <i class="fas fa-clipboard-check me-2"></i>Diagnosis Results
+        </h2>
+        {% if not results %}
+            <div class="alert alert-info">No matching diseases found for the selected symptoms.</div>
+        {% else %}
+            {% for result in results %}
+            <div class="card mb-4 result-card">
+                <div class="card-body">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="disease-icon me-3">
+                            <i class="fas fa-virus fa-2x text-primary"></i>
+                        </div>
+                        <h4 class="card-title mb-0">{{ result.disease|title }}</h4>
+                    </div>
+                    
+                    <div class="confidence-container mb-4">
+                        <label class="form-label d-flex justify-content-between">
+                            <span>Match Confidence</span>
+                            <span class="confidence-value">{{ "%.1f"|format(result.weighted_confidence) }}%</span>
+                        </label>
+                        <div class="progress">
+                            <div class="progress-bar confidence-bar" 
+                                role="progressbar"
+                                data-confidence="{{ result.weighted_confidence }}"
+                                style="width: 0%"
+                                aria-valuenow="{{ result.weighted_confidence }}"
+                                aria-valuemin="0"
+                                aria-valuemax="100">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="info-box mb-3">
+                                <h5><i class="fas fa-check-circle me-2"></i>Matched Symptoms</h5>
+                                <p class="mb-2">{{ result.matched_symptoms }} out of {{ result.total_disease_symptoms }} symptoms match</p>
+                                <div class="progress" style="height: 4px;">
+                                    <div class="progress-bar bg-success" style="width: {{ (result.matched_symptoms / result.total_disease_symptoms * 100)|round }}%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        {% if result.treatment %}
+                        <div class="col-md-6">
+                            <div class="info-box mb-3">
+                                <h5><i class="fas fa-prescription-bottle-medical me-2"></i>Treatment</h5>
+                                <p>{{ result.treatment }}</p>
+                            </div>
+                        </div>
+                        {% endif %}
+                    </div>
+                    
+                    {% if result.medicines %}
+                    <div class="medicines-box mt-3">
+                        <h5><i class="fas fa-pills me-2"></i>Recommended Medicines</h5>
+                        <p>{{ result.medicines }}</p>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+    {% endif %}
+
+    {% if result %}
+    <div class="results-section">
+        <h2 class="mb-4">
+            <i class="fas fa-clipboard-check me-2"></i>Disease Validation Result
+        </h2>
+        <div class="card result-card">
+            <div class="card-body">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="disease-icon me-3">
+                        <i class="fas fa-virus fa-2x text-primary"></i>
+                    </div>
+                    <h4 class="card-title mb-0">{{ result.disease|title }}</h4>
+                </div>
+                
+                <div class="confidence-container mb-4">
+                    <label class="form-label d-flex justify-content-between">
+                        <span>Diagnosis Confidence</span>
+                        <span class="confidence-value">{{ "%.1f"|format(result.confidence) }}%</span>
+                    </label>
+                    <div class="progress">
+                        <div class="progress-bar confidence-bar" 
+                            role="progressbar"
+                            data-confidence="{{ result.confidence }}"
+                            style="width: 0%"
+                            aria-valuenow="{{ result.confidence }}"
+                            aria-valuemin="0"
+                            aria-valuemax="100">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="info-box mb-3">
+                            <h5><i class="fas fa-check-circle me-2"></i>Symptoms Match</h5>
+                            <p class="mb-2">{{ result.matched_symptoms }} out of {{ result.total_symptoms }} symptoms match</p>
+                            <div class="progress" style="height: 4px;">
+                                <div class="progress-bar bg-success" style="width: {{ (result.matched_symptoms / result.total_symptoms * 100)|round }}%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    {% if result.treatment %}
+                    <div class="col-md-6">
+                        <div class="info-box mb-3">
+                            <h5><i class="fas fa-prescription-bottle-medical me-2"></i>Treatment</h5>
+                            <p>{{ result.treatment }}</p>
+                        </div>
+                    </div>
+                    {% endif %}
+                </div>
+                
+                {% if result.medicines %}
+                <div class="medicines-box mt-3">
+                    <h5><i class="fas fa-pills me-2"></i>Recommended Medicines</h5>
+                    <p>{{ result.medicines }}</p>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}
